@@ -1,0 +1,4 @@
+@baseURL = http://localhost:5161
+
+### GET Environment variable
+GET {{baseURL}}/APIKEY

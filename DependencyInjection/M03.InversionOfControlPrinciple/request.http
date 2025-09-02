@@ -1,0 +1,5 @@
+@baseUrl = https://localhost:7000
+
+### 
+GET {{baseUrl}}/weather/city/amman 
+

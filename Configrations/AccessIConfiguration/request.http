@@ -1,0 +1,12 @@
+@baseURL = https://localhost:5161
+
+
+
+
+
+
+### GET get bind section value and returns the object
+GET {{baseURL}}/get
+
+### GET  bind section value and avoid creating object
+GET {{baseURL}}/bind
