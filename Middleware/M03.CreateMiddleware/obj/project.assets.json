@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-XI\\Middleware\\M03.CreateMiddleware\\M01.MiddlewareOverview.csproj",
+      "projectUniqueName": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-II\\Middleware\\M03.CreateMiddleware\\M01.MiddlewareOverview.csproj",
       "projectName": "M01.MiddlewareOverview",
-      "projectPath": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-XI\\Middleware\\M03.CreateMiddleware\\M01.MiddlewareOverview.csproj",
+      "projectPath": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-II\\Middleware\\M03.CreateMiddleware\\M01.MiddlewareOverview.csproj",
       "packagesPath": "C:\\Users\\MO7AM\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-XI\\Middleware\\M03.CreateMiddleware\\obj\\",
+      "outputPath": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-II\\Middleware\\M03.CreateMiddleware\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
