@@ -1,0 +1,6 @@
+@baseUrl = https://localhost:7000
+
+
+
+Get {{baseUrl}}
+
