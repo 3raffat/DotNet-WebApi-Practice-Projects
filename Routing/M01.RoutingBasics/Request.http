@@ -1,0 +1,12 @@
+@baseUrl = https://localhost:7000
+
+
+//Minimal api
+Get {{baseUrl}}/Products
+
+//Controller api 
+Get {{baseUrl}}/Product/all
+
+//Explore Route Table 
+Get {{baseUrl}}/route-table
+
