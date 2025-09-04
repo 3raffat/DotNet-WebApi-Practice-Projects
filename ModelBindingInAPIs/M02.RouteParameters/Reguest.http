@@ -1,0 +1,14 @@
+
+@baseUrl= https://localhost:7000
+
+### Minimal API 
+GET  {{baseUrl}}/product-minimal/25
+
+### Minimal API-1
+GET  {{baseUrl}}/product-minimal-1/25
+
+### Minimal API-1
+GET  {{baseUrl}}/product-minimal-2/25?id=23
+
+### Controller
+GET  {{baseUrl}}/product-controller/242
