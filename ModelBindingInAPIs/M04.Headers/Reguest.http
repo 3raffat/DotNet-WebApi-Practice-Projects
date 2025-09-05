@@ -1,0 +1,9 @@
+@baseUrl= https://localhost:7000
+
+### Minimal API 
+GET  {{baseUrl}}/product-minimal
+X-Api-Version: v1
+
+### Controller
+GET  {{baseUrl}}/product-controller
+X-Api-Version: v1
