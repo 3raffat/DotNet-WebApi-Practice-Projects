@@ -1,0 +1,28 @@
+@baseUrl = https://localhost:7000
+
+
+
+### Minimal API 
+GET  {{baseUrl}}/product-minimal
+Content-Type: application/x-www-form-urlencoded
+
+name=Iphone&price=100
+
+### Controller
+GET  {{baseUrl}}/product-controller
+Content-Type: application/x-www-form-urlencoded
+
+name=Iphone&price=100
+
+
+###
+
+POST {{baseUrl}}/upload-minimal
+Content-Type: multipart/form-data; boundary=MyBoundary
+
+--MyBoundary
+Content-Disposition: form-data; name="file"; filename="ps.jpg"
+Content-Type: image/png
+
+<C:/CV/ps.jpg
+--MyBoundary--
