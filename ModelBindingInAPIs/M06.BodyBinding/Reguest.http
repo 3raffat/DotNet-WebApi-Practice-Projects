@@ -1,0 +1,21 @@
+
+@baseUrl= https://localhost:7000
+
+### Minimal API 
+POST {{baseUrl}}/product-minimal
+Content-Type: application/json
+
+{
+"name":"IPhone",
+"price":1000
+}
+
+
+### Controller
+POST {{baseUrl}}/product-controller
+Content-Type: application/json
+
+{
+"name":"IPhone",
+"price":1000
+}
