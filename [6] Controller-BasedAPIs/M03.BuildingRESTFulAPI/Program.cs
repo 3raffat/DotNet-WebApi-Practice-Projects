@@ -1,7 +1,11 @@
+using System.Text.Json.Serialization;
 using M03.BuildingRESTFulAPI.Data;
 
 var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddControllers();
+builder.Services.AddControllers().AddJsonOptions(options =>
+{
+    options.JsonSerializerOptions.DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingDefault;
+});
 
 builder.Services.AddSingleton<ProductRepository>();
 

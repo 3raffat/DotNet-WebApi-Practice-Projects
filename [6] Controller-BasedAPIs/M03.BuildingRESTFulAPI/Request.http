@@ -1,2 +1,22 @@
 @baseUrl= https://localhost:7000
+@productId = 2779ee47-10b0-4bd7-8342-404006aa1392
+### Options
+OPTIONS {{baseUrl}}/api/products
 
+### Head
+HEAD {{baseUrl}}/api/products/{{productId}}
+
+### GetById
+GET {{baseUrl}}/api/products/{{productId}}?includeReviews=false
+
+### GetPages
+GET {{baseUrl}}/api/products?page=1&pageSize=12
+
+### Create 
+POST  {{baseUrl}}/api/products
+Content-Type: application/json
+
+{
+    "name":"Iphone",
+    "Price":12.34
+}

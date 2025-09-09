@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M02.ControllerArchitecture")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d938857abc09d1b3d14c84128819a0e80206bfbb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b1f80a49e8cf02cfea83d1ec140da55b80bbbbe")]
 [assembly: System.Reflection.AssemblyProductAttribute("M02.ControllerArchitecture")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M02.ControllerArchitecture")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
