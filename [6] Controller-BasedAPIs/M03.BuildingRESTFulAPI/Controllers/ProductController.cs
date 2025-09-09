@@ -1,6 +1,7 @@
 using M03.BuildingRESTFulAPI.Data;
 using M03.BuildingRESTFulAPI.Requestes;
 using M03.BuildingRESTFulAPI.Responses;
+using Microsoft.AspNetCore.JsonPatch;
 using Microsoft.AspNetCore.Mvc;
 
 namespace M03.BuildingRESTFulAPI.Controllers;
@@ -76,5 +77,53 @@ public class ProductController(ProductRepository repository) : ControllerBase
         return CreatedAtRoute(routeName: nameof(GetProductById),
                        routeValues: new { productId = product.Id },
                        value: ProductResponse.FromModel(product));
+    }
+
+    [HttpPut("{productId:guid}")]
+    public IActionResult Put(Guid productId, UpdateProductRequest request)
+    {
+        var product = _repository.GetProductById(productId);
+
+        if (product is null)
+            return NotFound($"Product with Id '{productId}' not found");
+        product.Name = request.Name;
+        product.Price = request.Price ?? 0;
+
+        var succeeded = _repository.UpdateProduct(product);
+
+        if (!succeeded)
+            return StatusCode(500, "Failed to update product");
+
+        return NoContent();
+    }
+
+    [HttpPatch("{productId:guid}")]
+    public IActionResult Patch(Guid productId, JsonPatchDocument<UpdateProductRequest> patchDocument)
+    {
+
+        if (patchDocument is null)
+            return BadRequest("Invalid patch document");
+
+        var product = _repository.GetProductById(productId);
+
+        if (product is null)
+            return NotFound($"Product with Id '{productId}' not found");
+
+        var UpdateModel = new UpdateProductRequest
+        {
+            Name = product.Name,
+            Price = product.Price
+        };
+
+        patchDocument.ApplyTo(UpdateModel);
+
+        product.Price = UpdateModel.Price ?? 0;
+
+        var succeeded = _repository.UpdateProduct(product);
+
+        if (!succeeded)
+            return StatusCode(500, "Failed to update product");
+
+        return NoContent();
     }
 }

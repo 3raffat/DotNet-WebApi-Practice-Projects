@@ -20,3 +20,26 @@ Content-Type: application/json
     "name":"Iphone",
     "Price":12.34
 }
+
+
+### Put
+PUT {{baseUrl}}/api/products/{{productId}}
+Content-Type: application/json
+
+{
+    "name": "chocolate bar",
+    "price": 3.50
+}
+
+
+### PATCH
+PATCH  {{baseUrl}}/api/products/{{productId}}
+Content-Type: application/json-patch+json
+
+[
+  {
+    "op": "replace",
+    "path": "/price",
+    "value": 2.99
+  },
+]
