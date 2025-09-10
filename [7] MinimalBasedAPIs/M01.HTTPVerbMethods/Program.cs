@@ -1,4 +1,3 @@
-using M03.BuildingRESTFulAPI.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,6 +14,7 @@ app.MapPatch("api/products/{id}", (Guid id) => Results.NoContent());
 app.MapDelete("api/products/{id}", (Guid id) => Results.NoContent());
 
 app.MapMethods("api/products", ["OPTIONS"], () => Results.NoContent());
-app.MapMethods("api/products", ["OPTIONS"], () => Results.NoContent());
+
+app.MapMethods("api/products", ["HEAD"], () => Results.NoContent());
 
 app.Run();

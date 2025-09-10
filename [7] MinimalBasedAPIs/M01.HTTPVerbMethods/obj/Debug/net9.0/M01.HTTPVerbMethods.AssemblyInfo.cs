@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M01.HTTPVerbMethods")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2465c781d5871eab02f531d867bcd2c25e346fe3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db5c1d5e1e706fbeeda465ff28fbf54f8fbd06c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("M01.HTTPVerbMethods")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M01.HTTPVerbMethods")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
