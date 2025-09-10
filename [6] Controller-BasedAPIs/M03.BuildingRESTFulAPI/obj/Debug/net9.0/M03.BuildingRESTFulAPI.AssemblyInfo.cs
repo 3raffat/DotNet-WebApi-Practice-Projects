@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M03.BuildingRESTFulAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4b860d169f780fb8caf7d9f58fc62f74759cdca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c09d8c3eafeceac27ff0a9b3704b0a99ac577e0e")]
 [assembly: System.Reflection.AssemblyProductAttribute("M03.BuildingRESTFulAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M03.BuildingRESTFulAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

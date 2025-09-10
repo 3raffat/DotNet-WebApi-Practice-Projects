@@ -40,6 +40,27 @@ Content-Type: application/json-patch+json
   {
     "op": "replace",
     "path": "/price",
-    "value": 2.99
+    "value": 7.99
   },
 ]
+
+### Delete 
+DELETE   {{baseUrl}}/api/products/{{productId}}
+
+
+###
+POST {{baseUrl}}/api/products/process
+
+@JobId = eeeb569c-b2d9-4d5e-8398-353eb28f9aa0
+
+###
+GET {{baseUrl}}/api/products/status/{{JobId}}
+###
+GET {{baseUrl}}/api/products/csv
+###
+GET {{baseUrl}}/api/products/physical-csv-file
+###
+GET {{baseUrl}}/api/products/products-legacy
+###
+GET {{baseUrl}}/api/products/legacy-products
+###

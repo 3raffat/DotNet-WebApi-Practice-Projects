@@ -1,3 +1,4 @@
+using System.Text;
 using M03.BuildingRESTFulAPI.Data;
 using M03.BuildingRESTFulAPI.Requestes;
 using M03.BuildingRESTFulAPI.Responses;
@@ -125,5 +126,86 @@ public class ProductController(ProductRepository repository) : ControllerBase
             return StatusCode(500, "Failed to update product");
 
         return NoContent();
+    }
+
+    [HttpDelete("{productId:guid}")]
+    public IActionResult Delete(Guid productId)
+    {
+
+        if (!_repository.ExistsById(productId))
+            return NotFound($"Product with Id '{productId}' not found");
+
+        var succeeded = _repository.DeleteProduct(productId);
+
+        if (!succeeded)
+            return StatusCode(500, "Failed to update product");
+
+        return NoContent();
+    }
+
+    [HttpPost("process")]
+    public IActionResult ProcessAsync()
+    {
+        var jobId = Guid.NewGuid();
+        return Accepted($"/api/products/status/{jobId}", new { jobId, status = "Processing" });
+    }
+
+    [HttpGet("status/{jobId}")]
+    public IActionResult GetProcessingStatus(Guid jobId)
+    {
+        var isStillProcessing = false; // fake it
+
+        return Ok(new { jobId, status = isStillProcessing ? "Processing" : "Completed" });
+
+    }
+
+    [HttpGet("csv")]
+    public IActionResult GetProductsCSV()
+    {
+        var products = repository.GetProductsPage(1, 100);
+
+        var csvBuilder = new StringBuilder();
+        csvBuilder.AppendLine("Id,Name,Price");
+
+        foreach (var p in products)
+        {
+            csvBuilder.AppendLine($"{p.Id},{p.Name},{p.Price}");
+        }
+
+        var fileBytes = Encoding.UTF8.GetBytes(csvBuilder.ToString());
+
+        return File(fileBytes, "text/csv", "product-catalog_1_100.csv");
+    }
+
+    [HttpGet("physical-csv-file")]
+    public IActionResult GetPhysicalFile()
+    {
+        string filePath = Path.Combine(Directory.GetCurrentDirectory(), "Files", "Product.csv");
+
+        return PhysicalFile(filePath, "text/csv", "products-export.csv");
+    }
+
+    [HttpGet("products-legacy")]
+    public IActionResult GetRedirect()
+    {
+        return Redirect("/api/products/temp-products");
+    }
+
+    [HttpGet("temp-products")]
+    public IActionResult TempProducts()
+    {
+        return Ok(new { message = "You're in the temp endpoint. Chill." });
+    }
+
+    [HttpGet("legacy-products")]
+    public IActionResult GetPermanentRedirect()
+    {
+        return RedirectPermanent("/api/products/product-catalog");
+    }
+
+    [HttpGet("product-catalog")]
+    public IActionResult Catalog()
+    {
+        return Ok(new { message = "This is the permanent new location." });
     }
 }
