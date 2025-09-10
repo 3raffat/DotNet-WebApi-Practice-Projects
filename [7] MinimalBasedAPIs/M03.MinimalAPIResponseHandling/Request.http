@@ -1,0 +1,21 @@
+@baseUrl = https://localhost:7000
+@productId = 7d2f3b91-3f2d-4f0a-92c1-4567890abcde
+### text
+GET {{baseUrl}}/text
+
+### json
+GET {{baseUrl}}/json
+
+### Results
+GET {{baseUrl}}/api/products-le-ir/{{productId}}
+
+### TypedResults
+GET {{baseUrl}}/api/products-le-tr/{{productId}}
+
+
+
+### Results Methods Reference
+GET {{baseUrl}}/api/products-mr-ir/{{productId}}
+
+### TypedResults Methods Reference
+GET {{baseUrl}}/api/products-mr-tr/{{productId}}
