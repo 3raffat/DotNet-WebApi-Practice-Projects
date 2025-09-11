@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "PR00YXx9Qpw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-II\\[8]  API Versioning\\M03.HeaderVersioningController\\M03.HeaderVersioningController.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MO7AM\\.nuget\\packages\\microsoft.aspnetcore.mvc.versioning\\5.1.0\\microsoft.aspnetcore.mvc.versioning.5.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
