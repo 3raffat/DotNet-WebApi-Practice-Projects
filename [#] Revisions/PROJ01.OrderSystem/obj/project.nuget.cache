@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "ABAJn7MF3xc=",
+  "dgSpecHash": "ZxqTn11xS7c=",
   "success": true,
   "projectFilePath": "C:\\Users\\MO7AM\\Downloads\\asp.Net\\API-II\\[#] Revisions\\PROJ01.OrderSystem\\PROJ01.OrderSystem.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\MO7AM\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\MO7AM\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
     "C:\\Users\\MO7AM\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\MO7AM\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
     "C:\\Users\\MO7AM\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

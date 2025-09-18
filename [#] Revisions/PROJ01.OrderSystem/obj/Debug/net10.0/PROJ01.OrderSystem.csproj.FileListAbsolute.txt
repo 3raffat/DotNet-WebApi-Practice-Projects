@@ -150,3 +150,5 @@ C:\Users\MO7AM\Downloads\asp.Net\API-II\[#] Revisions\PROJ01.OrderSystem\obj\Deb
 C:\Users\MO7AM\Downloads\asp.Net\API-II\[#] Revisions\PROJ01.OrderSystem\obj\Debug\net10.0\PROJ01.OrderSystem.pdb
 C:\Users\MO7AM\Downloads\asp.Net\API-II\[#] Revisions\PROJ01.OrderSystem\obj\Debug\net10.0\PROJ01.OrderSystem.genruntimeconfig.cache
 C:\Users\MO7AM\Downloads\asp.Net\API-II\[#] Revisions\PROJ01.OrderSystem\obj\Debug\net10.0\ref\PROJ01.OrderSystem.dll
+C:\Users\MO7AM\Downloads\asp.Net\API-II\[#] Revisions\PROJ01.OrderSystem\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\MO7AM\Downloads\asp.Net\API-II\[#] Revisions\PROJ01.OrderSystem\bin\Debug\net10.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll

@@ -8,6 +8,8 @@ builder.Services.AddDatabase(builder.Configuration["sqlConnection"]);
 
 builder.Services.AddRepositories();
 
+builder.Services.AddAutoMapper(typeof(Program));
+
 var app = builder.Build();
 
 app.MapControllers();

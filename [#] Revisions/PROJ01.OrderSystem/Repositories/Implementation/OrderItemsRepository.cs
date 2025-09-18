@@ -43,4 +43,14 @@ public sealed class OrderItemsRepository(AppDbContext _context) : IRepository<Or
     {
         return await _context.OrderItems.ToListAsync(cancellation);
     }
+
+    public async Task<bool> ExistsByNameAsync(string entityName, CancellationToken cancellation = default)
+    {
+        return false;
+    }
+
+    public async Task<bool> ExistsByIdAsync(Guid id, CancellationToken cancellation = default)
+    {
+        return await _context.OrderItems.AnyAsync(x => x.Id == id, cancellation);
+    }
 }

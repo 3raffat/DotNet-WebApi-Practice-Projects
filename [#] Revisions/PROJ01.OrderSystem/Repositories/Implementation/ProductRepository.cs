@@ -16,31 +16,39 @@ public sealed class ProductRepository(AppDbContext _context) : IRepository<Produ
 
     public async Task UpdateAsync(Product request, CancellationToken cancellation = default)
     {
-        var existingProduct = await _context.Products.FindAsync(request.Id, cancellation);
-        if (existingProduct is null)
-            throw new KeyNotFoundException($"Product with Id {request.Id} not found.");
-
-        _context.Entry(existingProduct).CurrentValues.SetValues(request);
+        _context.Products.Update(request);
         await _context.SaveChangesAsync(cancellation);
     }
 
     public async Task DeleteAsync(Guid requestId, CancellationToken cancellation = default)
     {
         var Product = await _context.Products.FindAsync(requestId, cancellation);
-        if (Product is null)
-            throw new KeyNotFoundException($"Product with Id {requestId} not found.");
 
         _context.Products.Remove(Product);
+
         await _context.SaveChangesAsync(cancellation);
     }
 
     public async Task<Product?> GetByIdAsync(Guid requestId, CancellationToken cancellation = default)
     {
-        return await _context.Products.FindAsync(requestId, cancellation);
+        return await _context.Products.FirstOrDefaultAsync(x => x.Id == requestId, cancellation);
     }
 
     public async Task<List<Product>> GetListAsync(CancellationToken cancellation = default)
     {
         return await _context.Products.ToListAsync(cancellation);
+    }
+
+    public async Task<bool> ExistsByNameAsync(string entityName, CancellationToken cancellation = default)
+    {
+        if (string.IsNullOrWhiteSpace(entityName))
+            return false;
+
+        return await _context.Products.AnyAsync(x => x.Name.ToLower() == entityName.ToLower(), cancellation);
+    }
+
+    public async Task<bool> ExistsByIdAsync(Guid id, CancellationToken cancellation = default)
+    {
+        return await _context.Products.AnyAsync(x => x.Id == id, cancellation);
     }
 }
