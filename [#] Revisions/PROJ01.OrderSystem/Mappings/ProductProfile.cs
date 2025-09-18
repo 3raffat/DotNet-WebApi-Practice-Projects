@@ -10,10 +10,10 @@ public sealed class ProductProfile : Profile
     public ProductProfile()
     {
         CreateMap<CreateProductRequest, Product>()
-        .ForMember(x => x.Id, z => z.MapFrom(_ => Guid.NewGuid())).ReverseMap();
+        .ForMember(x => x.Id, z => z.MapFrom(_ => Guid.NewGuid()));
 
         CreateMap<UpdateProductRequest, Product>()
-        .ForMember(x => x.Id, z => z.Ignore()).ReverseMap();
+        .ForMember(x => x.Id, z => z.Ignore());
 
         CreateMap<ProductResponse, Product>().ReverseMap();
     }

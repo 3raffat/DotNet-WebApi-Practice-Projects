@@ -9,17 +9,19 @@ namespace PROJ01.OrderSystem.Controllers;
 
 [ApiController]
 [Route("api/products")]
-public sealed class ProductController(IRepository<Product> _repository, IMapper _mapper) : ControllerBase
+public sealed class ProductsController(IRepository<Product> _repository, IMapper _mapper) : ControllerBase
 {
 
     [HttpGet]
-    public async Task<IActionResult> GetProducts()
+    public async Task<IActionResult> GetProducts(CancellationToken cancellation = default)
     {
-        var data = await _repository.GetListAsync();
+        var data = await _repository.GetListAsync(cancellation);
+        if (!data.Any())
+            return NotFound();
 
         var response = _mapper.Map<List<ProductResponse>>(data);
 
-        return data is null ? NotFound() : Ok(response);
+        return Ok(response);
     }
 
     [HttpGet("{productId:guid}")]

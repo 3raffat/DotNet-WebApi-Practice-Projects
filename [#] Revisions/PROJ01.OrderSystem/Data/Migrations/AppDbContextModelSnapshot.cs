@@ -40,7 +40,7 @@ namespace PROJ01.OrderSystem.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("orders");
+                    b.ToTable("Orders");
                 });
 
             modelBuilder.Entity("PROJ01.OrderSystem.Models.OrderItem", b =>
@@ -67,7 +67,7 @@ namespace PROJ01.OrderSystem.Data.Migrations
 
                     b.HasIndex("ProductId");
 
-                    b.ToTable("orderItems");
+                    b.ToTable("OrderItems");
                 });
 
             modelBuilder.Entity("PROJ01.OrderSystem.Models.Product", b =>
@@ -85,7 +85,7 @@ namespace PROJ01.OrderSystem.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("products");
+                    b.ToTable("Products");
                 });
 
             modelBuilder.Entity("PROJ01.OrderSystem.Models.OrderItem", b =>

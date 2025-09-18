@@ -51,4 +51,6 @@ public sealed class ProductRepository(AppDbContext _context) : IRepository<Produ
     {
         return await _context.Products.AnyAsync(x => x.Id == id, cancellation);
     }
+
+
 }

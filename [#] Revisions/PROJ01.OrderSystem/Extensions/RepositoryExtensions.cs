@@ -5,14 +5,12 @@ using PROJ01.ProductSystem.Repositories.Implementation;
 
 namespace PROJ01.OrderSystem.Extensions;
 
-
 public static class RepositoryExtensions
 {
     public static IServiceCollection AddRepositories(this IServiceCollection services)
     {
-        services.AddScoped<IRepository<Order>, OrderRepository>();
+        services.AddScoped<IOrderRepository, OrderRepository>();
         services.AddScoped<IRepository<Product>, ProductRepository>();
-        services.AddScoped<IRepository<OrderItem>, OrderItemsRepository>();
 
         return services;
     }

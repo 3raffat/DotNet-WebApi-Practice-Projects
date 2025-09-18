@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PROJ01.OrderSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de21b6ee3e38431659de5ca92807f9aff208d6d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f2f7706dc6df580c9fdc500cba2ef3f5897ba83")]
 [assembly: System.Reflection.AssemblyProductAttribute("PROJ01.OrderSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PROJ01.OrderSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
