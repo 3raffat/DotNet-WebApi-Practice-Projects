@@ -67,4 +67,25 @@ public sealed class OrdersController(IOrderRepository _repository, IMapper _mapp
 
     }
 
+    [HttpPut("{orderId:guid}")]
+    public async Task<IActionResult> UpdateOrder([FromRoute] Guid orderId, UpdateOrderRequest request, CancellationToken cancellation = default)
+    {
+        if (orderId == Guid.Empty)
+            return BadRequest("Invalid Product Id.");
+
+        var order = await _repository.GetByIdAsync(orderId, cancellation);
+
+        if (order is null)
+            return NotFound($"Order with Id {orderId} is not found");
+
+        _mapper.Map(request, order);
+
+        order.Items.Clear();
+
+
+        await _repository.UpdateAsync(order);
+
+        return Ok();
+    }
+
 }

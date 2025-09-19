@@ -24,8 +24,7 @@ public sealed class OrderProfile : Profile
         CreateMap<UpdateOrderRequest, Order>()
             .ForMember(x => x.TotalAmount, z => z.MapFrom(z => z.Items.Sum(i => i.Quantity * i.UnitPrice)));
 
-        CreateMap<UpdateOrderItemRequest, OrderItem>()
-        .ForMember(x => x.Product, z => z.Ignore());
+        CreateMap<UpdateOrderItemRequest, OrderItem>().ReverseMap();
 
     }
 }
