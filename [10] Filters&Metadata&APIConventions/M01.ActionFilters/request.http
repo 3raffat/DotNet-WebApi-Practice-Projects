@@ -1,0 +1,4 @@
+@baseUrl = https://localhost:7000
+
+
+GET  {{baseUrl}}/api/products
