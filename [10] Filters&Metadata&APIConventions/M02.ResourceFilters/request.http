@@ -1,0 +1,6 @@
+@baseUrl = https://localhost:7000
+
+
+GET  {{baseUrl}}/api/products
+tenantId:TenantA
+x-api-key:TenantAKey
