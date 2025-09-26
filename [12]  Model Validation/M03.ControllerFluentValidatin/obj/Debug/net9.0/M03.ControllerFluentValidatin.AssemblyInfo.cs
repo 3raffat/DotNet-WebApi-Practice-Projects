@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M03.ControllerFluentValidatin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59089c75d1f295fff0d4c6bd502cbb58c4371ae9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16b832e20485d3bff02a6610c709c88ac4fe493d")]
 [assembly: System.Reflection.AssemblyProductAttribute("M03.ControllerFluentValidatin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M03.ControllerFluentValidatin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

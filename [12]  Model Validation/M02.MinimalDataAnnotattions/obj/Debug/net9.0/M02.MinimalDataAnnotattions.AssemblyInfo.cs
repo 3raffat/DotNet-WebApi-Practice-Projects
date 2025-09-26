@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M02.MinimalDataAnnotattions")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bbf15f7bd59ad79acde975a0d096f9731d733839")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16b832e20485d3bff02a6610c709c88ac4fe493d")]
 [assembly: System.Reflection.AssemblyProductAttribute("M02.MinimalDataAnnotattions")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M02.MinimalDataAnnotattions")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
