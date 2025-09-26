@@ -1,0 +1,9 @@
+@baseUrl = https://localhost:7000
+
+
+### login
+GET {{baseUrl}}/login
+### user
+GET {{baseUrl}}/user
+###logout
+GET {{baseUrl}}/logout
