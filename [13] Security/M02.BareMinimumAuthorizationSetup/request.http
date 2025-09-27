@@ -1,0 +1,26 @@
+@baseUrl = https://localhost:7000
+
+
+### login
+GET {{baseUrl}}/login
+### user
+GET {{baseUrl}}/user
+###logout
+GET {{baseUrl}}/logout
+### secure
+GET {{baseUrl}}/secure
+
+### /supervisor-only-1
+GET {{baseUrl}}/supervisor-only-1
+### /supervisor-only-2
+GET {{baseUrl}}/supervisor-only-2
+
+### /admin-only-1
+GET {{baseUrl}}/admin-only-1
+### /admin-only-2
+GET {{baseUrl}}/admin-only-2 
+
+### /drive/bus-1
+GET {{baseUrl}}/drive/bus-1
+### /drive/bus-2
+GET {{baseUrl}}/drive/bus-2
