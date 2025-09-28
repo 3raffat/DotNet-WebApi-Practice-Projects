@@ -10,11 +10,11 @@
 using System;
 using System.Reflection;
 
-[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("0bf6819b-6210-4d30-8101-51bf2fec762b")]
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("cc72b8c5-7cc6-4003-93fb-8306769142d0")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("PROJ01.OrderSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db42cd6080050aee1772dec72a913bbb4b71678c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a5c41f33644f334f3b9a50fe3a2efdb568fa5b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("PROJ01.OrderSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PROJ01.OrderSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
