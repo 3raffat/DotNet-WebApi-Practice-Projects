@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M01.CachingInMemory")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b1b8b9a63ff651b247c61328330e9e0271bda9d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+354998a8673e84e13bff5eeccfd2562b441fbaec")]
 [assembly: System.Reflection.AssemblyProductAttribute("M01.CachingInMemory")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M01.CachingInMemory")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
