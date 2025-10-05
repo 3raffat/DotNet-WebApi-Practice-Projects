@@ -1,0 +1,6 @@
+@baseUrl = https://localhost:7000
+
+@orderId = fb825b22-be3f-4dfe-91eb-66bafd8e7825
+
+POST {{baseUrl}}/api/orders/{{orderId}}/process
+
