@@ -1,0 +1,104 @@
+## ============================================================================
+## .NET 10 / ASP.NET Core Comprehensive .gitignore
+## ============================================================================
+
+# Build results & generated .NET artifacts (recursive across all nested projects)
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+publish/
+
+# Test results & code coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# NuGet generated files (preserves NuGet.Config and packages.lock.json)
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+*.csproj.nuget.*
+*.fsproj.nuget.*
+*.vbproj.nuget.*
+
+# Visual Studio
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.VisualState.xml
+UpgradeLog*.htm
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pubxml
+*.pubxml.user
+*.Publish.xml
+*.publishsettings
+*.cache
+*.pdb
+*.log
+*.tmp
+*.bak
+*.pidb
+*.svclog
+*.scc
+*.tlog
+
+# VS Code (preserves shared settings, tasks, launch configs, and recommended extensions)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+
+# JetBrains Rider & ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+DOTNET10-UPGRADE-REPORT.md
