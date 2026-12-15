@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\AccessOptionsPattern.props" />
-</Project>
